@@ -1,0 +1,3 @@
+{"rollno": "164", "name": "venky", "course": "mca", "year": "2025", "section": "ca1", "dob": "01-10-2025", "promise": "nothing"}
+{"rollno": "20", "name": "SIVA", "course": "MCA", "year": "2025", "section": "CA1", "dob": "01-10-2025", "promise": "I LOVE YOU PAPAAA......"}
+{"rollno": "164", "name": "VENKY", "course": "MCA", "year": "2025", "section": "CA - 1", "dob": "01-10-2025", "promise": "NOTHING"}
